@@ -1,0 +1,52 @@
+# OpenChart Intraday Trading Bot
+
+A Python-based intraday trading screener that analyzes NSE stocks using technical indicators and generates buy/sell signals.
+
+## Features
+
+- Fetches NSE historical market data using OpenChart
+- Calculates technical indicators:
+  - EMA (9)
+  - RSI (14)
+  - ADX / DMI
+- Generates Buy / Sell signals
+- Modular architecture for strategy testing
+
+## Tech Stack
+
+Python  
+Pandas  
+TA Library  
+OpenChart API  
+
+## Project Structure
+
+bot.py → main trading loop  
+price_fetcher.py → market data retrieval  
+strategy.py → indicator calculations and signals  
+
+## Example Output
+
+```
+Fetching RELIANCE
+{'Symbol': 'RELIANCE', 'Price': 2923.4, 'RSI': 56.3, 'ADX': 24.1, 'Signal': 'BUY'}
+```
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Bot
+
+```bash
+python bot.py
+```
+
+## Future Improvements
+
+- Telegram alerts
+- Backtesting engine
+- Risk management module
+- Live trading integration
